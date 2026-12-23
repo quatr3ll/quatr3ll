@@ -13,8 +13,6 @@
 - **[moeru-ai/airi](https://github.com/moeru-ai/airi)**: fixed the [Minecraft planner sandbox on Node.js 26](https://github.com/moeru-ai/airi/pull/3739) and [stopped runaway LLM loops](https://github.com/moeru-ai/airi/pull/3884) on repeated failures.
 - **[kmscon/libtsm](https://github.com/kmscon/libtsm)**: fixed [mouse selection in tmux under kmscon](https://github.com/kmscon/libtsm/pull/75).
 
-Also reported [mt7921e Wi-Fi S3 resume timeouts](https://github.com/openwrt/mt76/issues/1182) in `openwrt/mt76` and [missing structured-array routes](https://github.com/yakisoba0728/vrfkit/issues/41) in Valorant `.vrf` replay parsing.
-
 ### Stack
 
 <p>
