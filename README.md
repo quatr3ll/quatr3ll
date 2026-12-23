@@ -4,8 +4,6 @@
   <img alt="quat" src="./assets/banner-dark.svg" width="100%">
 </picture>
 
-I work on local LLMs, from embedding benchmarks to offline memory for coding agents. I also help port GTA V to the Nintendo Switch and make Minecraft mods.
-
 ### Contributions
 
 - **[LoLrD/gtav-nx](https://github.com/LoLrD/gtav-nx)** (GTA V on Nintendo Switch, [all PRs](https://github.com/LoLrD/gtav-nx/pulls?q=is%3Apr+author%3Aquatr3ll))
