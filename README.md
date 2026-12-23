@@ -8,8 +8,8 @@
 
 - **[LoLrD/gtav-nx](https://github.com/LoLrD/gtav-nx)** (GTA V on Nintendo Switch, [all PRs](https://github.com/LoLrD/gtav-nx/pulls?q=is%3Apr+author%3Aquatr3ll))
   - [ARM64 NEON rewrites](https://github.com/LoLrD/gtav-nx/pull/40), [CPU optimizations](https://github.com/LoLrD/gtav-nx/pull/39), and [faster audio mixing](https://github.com/LoLrD/gtav-nx/pull/38)
-  - [HD rumble](https://github.com/LoLrD/gtav-nx/pull/29), [adjustable radar/subtitle scaling](https://github.com/LoLrD/gtav-nx/pull/31), and [Switch button prompts](https://github.com/LoLrD/gtav-nx/pull/41)
-  - [Fixed double anti-aliasing](https://github.com/LoLrD/gtav-nx/pull/37) by bypassing native FXAA
+  - [GPU strip-joining fix](https://github.com/LoLrD/gtav-nx/pull/44), [bypassed native FXAA](https://github.com/LoLrD/gtav-nx/pull/37) (double-AA), and [skipped FXAA copy](https://github.com/LoLrD/gtav-nx/pull/49)
+  - [HD rumble](https://github.com/LoLrD/gtav-nx/pull/29), [radar/subtitle scaling](https://github.com/LoLrD/gtav-nx/pull/31), [Switch button prompts](https://github.com/LoLrD/gtav-nx/pull/41), and [scope prop fix](https://github.com/LoLrD/gtav-nx/pull/45)
 - **[moeru-ai/airi](https://github.com/moeru-ai/airi)**: fixed the [Minecraft planner sandbox on Node.js 26](https://github.com/moeru-ai/airi/pull/3739) and [stopped runaway LLM loops](https://github.com/moeru-ai/airi/pull/3884) on repeated failures.
 - **[kmscon/libtsm](https://github.com/kmscon/libtsm)**: fixed [mouse selection in tmux under kmscon](https://github.com/kmscon/libtsm/pull/75).
 
