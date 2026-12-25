@@ -6,6 +6,9 @@
 
 ### Contributions
 
+- **[TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos)** (cross-platform Loom client for Linux & Windows, [all PRs](https://github.com/TelegramMessenger/telegram-macos/pulls?q=is%3Apr+author%3Aquatr3ll))
+  - Cross-platform Linux/Windows unification: [desktop file panels](https://github.com/TelegramMessenger/telegram-macos/pull/4065), [user verification](https://github.com/TelegramMessenger/telegram-macos/pull/4096), and [portal location requests](https://github.com/TelegramMessenger/telegram-macos/pull/4020)
+  - Core & media cleanup: [unified image box blur](https://github.com/TelegramMessenger/telegram-macos/pull/4127), [HLS box reader](https://github.com/TelegramMessenger/telegram-macos/pull/3958), and SwiftMath ([bold style](https://github.com/TelegramMessenger/telegram-macos/pull/3993), [table limits](https://github.com/TelegramMessenger/telegram-macos/pull/4084))
 - **[LoLrD/gtav-nx](https://github.com/LoLrD/gtav-nx)** (GTA V on Nintendo Switch, [all PRs](https://github.com/LoLrD/gtav-nx/pulls?q=is%3Apr+author%3Aquatr3ll))
   - [ARM64 NEON rewrites](https://github.com/LoLrD/gtav-nx/pull/40), [CPU optimizations](https://github.com/LoLrD/gtav-nx/pull/39), and [faster audio mixing](https://github.com/LoLrD/gtav-nx/pull/38)
   - [GPU strip-joining fix](https://github.com/LoLrD/gtav-nx/pull/44), [bypassed native FXAA](https://github.com/LoLrD/gtav-nx/pull/37) (double-AA), [skipped FXAA copy](https://github.com/LoLrD/gtav-nx/pull/49), and [graphics-path tile copy](https://github.com/LoLrD/gtav-nx/pull/51)
